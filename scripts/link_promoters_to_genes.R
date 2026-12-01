@@ -17,7 +17,6 @@ prox_enh <- prox_prom_enh[prox_prom_enh$cCRE_class == "Proximal enhancer"]
 rep_trans <- readRDS("../input/representative_transcripts.rds")
 epd_tss <- readRDS("../input/epd_promoters_with_gene_annotation.rds")
 cage_tss <- readRDS("../input/cage_peaks_with_gene_annotation.rds")
-genes_to_use <- "custom_gene_list" # options are "random" or "custom_genes_list"
 custom_gene_list <- c("ENSG00000100336", "ENSG00000076344", "ENSG00000204920") # APOL4 (Fig4), RGS11 (Supp Fig 8), ZNF155 (Supp Fig 8)
 
 # Step 1. Allocate PLS to nearest gene(s) based on all TSS in EPD database.

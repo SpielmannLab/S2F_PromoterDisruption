@@ -14,7 +14,7 @@ from huggingface_hub import login
 from tqdm import tqdm
 
 # Add custom functions for scoring
-sys.path.append("./scripts_n_settings/")
+sys.path.append("./functions/")
 import my_helper_functions
 print("Now loaded all the libraries")
 

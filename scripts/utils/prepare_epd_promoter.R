@@ -1,9 +1,11 @@
 #! /usr/bin/env Rscript
 
 # Exports a GRanges object of the following format:
-#     seqnames    ranges strand |      SYMBOL         ENSEMBL  refseq_mrna
-#        <Rle> <IRanges>  <Rle> | <character>     <character>  <character>
-# [1]     chr1    959256      - |       NOC2L ENSG00000188976    NM_015658
+# seqnames    ranges strand |      SYMBOL         ENSEMBL       TXNAME      EPD_ID    EPD_TYPE
+#    <Rle> <IRanges>  <Rle> | <character>     <character>  <character> <character> <character>
+#     chr1    959256      - |       NOC2L ENSG00000188976    NM_015658     NOC2L_1      region
+#     chr1    960632      + |      KLHL17 ENSG00000187961    NM_198317    KLHL17_1      region
+#     chr1    966481      + |     PLEKHN1 ENSG00000187583    NM_032129   PLEKHN1_1      region
 
 library(GenomicRanges)
 library(dplyr)

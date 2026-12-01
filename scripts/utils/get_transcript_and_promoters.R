@@ -1,9 +1,11 @@
 #!/usr/bin/env Rscript
 
-# Output is a R GenomicRanges object containing representaive transcripts (MANE, Refseq SELECT) with the following format saved as rds file
-#                     seqnames   ranges        strand |   TXID        TXNAME           ENSEMBL
-#                     <Rle>      <IRanges>     <Rle>  |   <integer>   <character>      <character>
-#  NM_001005484.2     chr1       65019-65518      +   |   1           NM_001005484.2   ENSG00000186092
+# Output is a R GenomicRanges object containing representative transcripts (MANE, Refseq SELECT) with the following format saved as rds file
+# seqnames          ranges strand |       TXNAME      TXID         ENSEMBL
+#    <Rle>       <IRanges>  <Rle> |  <character> <integer>     <character>
+#     chr1   960584-965719      + |    NM_198317         3 ENSG00000187961
+#     chr1   966482-975865      + |    NM_032129         4 ENSG00000187583
+#     chr1 1013497-1014540      + |    NM_005101         5 ENSG00000187608
 
 library(txdbmaker) # Create TxDb from UCSC gene tracks
 # library(AnnotationHub) #

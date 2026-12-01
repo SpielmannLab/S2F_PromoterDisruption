@@ -1,4 +1,6 @@
 #!/usr/bin/env python
+# This script allows collection of all supported biosamples in AlphaGenome.
+
 import os
 from pathlib import Path
 
